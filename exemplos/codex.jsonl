@@ -1,0 +1,9 @@
+{"type": "session_meta", "payload": {"id": "codex-demo"}}
+{"type": "event_msg", "payload": {"type": "task_started"}}
+{"type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "1", "command": "rg amostra", "exit_code": 0}}}
+{"type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "2", "command": "cat exemplo.txt", "exit_code": 0}}}
+{"type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "3", "command": "git diff", "exit_code": 0}}}
+{"type": "event_msg", "payload": {"type": "task_started"}}
+{"type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "4", "command": "git status", "exit_code": 0}}}
+{"type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "5", "command": "git restore exemplo.txt", "exit_code": 0}}}
+{"type": "event_msg", "payload": {"type": "item_completed", "item": {"type": "CommandExecution", "id": "6", "command": "pytest", "exit_code": 0}}}

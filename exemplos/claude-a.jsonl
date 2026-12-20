@@ -1,0 +1,9 @@
+{"type": "user", "sessionId": "claude-demo-a", "message": {"content": [{"type": "text", "text": "Confira a documentação de exemplo"}]}}
+{"type": "assistant", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_use", "id": "1", "name": "Grep", "input": {"pattern": "demo"}}]}}
+{"type": "user", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_result", "tool_use_id": "1", "is_error": false, "content": "Dado inventado"}]}}
+{"type": "assistant", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_use", "id": "2", "name": "Bash", "input": {"command": "pytest"}}]}}
+{"type": "user", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_result", "tool_use_id": "2", "is_error": true, "content": "Dado inventado"}]}}
+{"type": "assistant", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_use", "id": "3", "name": "Read", "input": {"file_path": "a.txt"}}]}}
+{"type": "user", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_result", "tool_use_id": "3", "is_error": false, "content": "Dado inventado"}]}}
+{"type": "assistant", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_use", "id": "4", "name": "Bash", "input": {"command": "git diff"}}]}}
+{"type": "user", "sessionId": "claude-demo-a", "message": {"content": [{"type": "tool_result", "tool_use_id": "4", "is_error": false, "content": "Dado inventado"}]}}
