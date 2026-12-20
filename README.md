@@ -4,7 +4,6 @@
 
 [![Fluxo salvo](guia/assets/banner.jpg)](https://inematds.github.io/fluxo-salvo/guia/)
 
-🎬 Vídeo: acompanhe a seção de vídeos do guia.
 
 ## O que é
 
