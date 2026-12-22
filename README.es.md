@@ -11,6 +11,8 @@ Puedes reutilizar los pasos que ya funcionaron cuando le pides a la IA que repit
 
 [Guía y hoja de ruta](https://inematds.github.io/fluxo-salvo/guia/es/) · [Construir desde cero (Playbook)](PLAYBOOK.es.md) · [Kit](fluxo_salvo.py)
 
+🎬 Vídeo (45 s, en portugués): [Guarda la forma que funcionó](https://www.youtube.com/watch?v=TvIovyDFbcM)
+
 Las tres perspectivas están disponibles. La guía incluye la hoja de ruta, el Playbook describe cómo construir el proyecto y el Kit incluye el lector y las pruebas.
 
 > Ejecuta Flujo guardado con los ejemplos del proyecto y muestra la secuencia propuesta. Explica por qué se incluyó cada paso. Detente en la vista previa y espera a que yo decida antes de exportar.

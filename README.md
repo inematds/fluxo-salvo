@@ -11,6 +11,8 @@ Você pode aproveitar os passos que já deram certo quando pede a mesma tarefa �
 
 [Guia e Roadmap](https://inematds.github.io/fluxo-salvo/guia/) · [Construir do zero (Playbook)](PLAYBOOK.md) · [Kit](fluxo_salvo.py)
 
+🎬 Vídeo (45 s): [Guarde o jeito que funcionou](https://www.youtube.com/watch?v=TvIovyDFbcM)
+
 As três visões estão disponíveis. O Roadmap está no guia, o Playbook descreve a construção e o Kit traz o leitor e os testes.
 
 > Rode o Fluxo salvo com os exemplos do projeto e mostre a sequência proposta. Explique por que cada passo entrou. Pare na prévia e espere minha escolha antes de exportar.

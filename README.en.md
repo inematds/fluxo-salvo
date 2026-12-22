@@ -11,6 +11,8 @@ When you ask AI to do the same task again, you can reuse the steps that worked b
 
 [Guide and Roadmap](https://inematds.github.io/fluxo-salvo/guia/en/) · [Build from Scratch (Playbook)](PLAYBOOK.en.md) · [Kit](fluxo_salvo.py)
 
+🎬 Video (45 s, in Portuguese): [Save the way that worked](https://www.youtube.com/watch?v=TvIovyDFbcM)
+
 All three views are available. The Roadmap is in the guide, the Playbook explains how to build the project, and the Kit includes the log reader and tests.
 
 > Run Fluxo salvo with the project examples and show me the proposed sequence. Explain why each step was included. Stop at the preview and wait for my decision before exporting.
