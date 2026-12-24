@@ -17,6 +17,24 @@ Las tres perspectivas están disponibles. La guía incluye la hoja de ruta, el P
 
 > Ejecuta Flujo guardado con los ejemplos del proyecto y muestra la secuencia propuesta. Explica por qué se incluyó cada paso. Detente en la vista previa y espera a que yo decida antes de exportar.
 
+## Qué incluye el kit
+
+Este kit te ayuda a aprovechar los pasos que tu IA ya ejecutó en sesiones anteriores. Puedes ver la secuencia, revisarla y decidir si la guardas como instrucciones reutilizables. Para eso, recibes lo siguiente:
+
+**Qué hace el programa**
+
+- **[Lector de registros](fluxo_salvo.py)**: lee los registros de las sesiones de Claude Code y Codex y vincula cada operación reconocida con su resultado registrado.
+- **[Filtro de fallos y reversiones](fluxo_salvo.py)**: descarta las operaciones que fallaron y las ediciones de turnos anteriores a una reversión si esta aparece en los registros.
+- **[Vista previa de los pasos que se repiten](fluxo_salvo.py)**: muestra secuencias de 2 a 6 pasos que aparecen en al menos dos sesiones e indica en cuántas aparece cada una.
+- **[Resumen solo con números](fluxo_salvo.py)**: cuenta las sesiones, los pasos y las propuestas sin mostrar cuáles son los pasos ni el texto de tus conversaciones.
+- **[Exportación con tu aprobación](fluxo_salvo.py)**: guarda la secuencia que aprobaste como una skill (instrucciones reutilizables para la IA) y conserva el archivo existente.
+
+**Qué incluye el kit**
+
+- **[Tres sesiones de ejemplo](exemplos/)**: incluyen registros ficticios de dos sesiones de Claude Code y una de Codex para que puedas probar el kit antes de usar tus propios registros.
+- **[Playbook de implementación](PLAYBOOK.es.md)**: explica cómo crear el lector en cuatro etapas, con instrucciones listas para darle a la IA y una verificación en cada etapa.
+- **[Siete pruebas automatizadas](testes/test_fluxo.py)**: verifican la lectura de los registros, el conteo de sesiones, las reversiones y el requisito de tu aprobación antes de guardar.
+
 ---
 
 ## Instalación técnica

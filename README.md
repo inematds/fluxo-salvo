@@ -17,6 +17,24 @@ As três visões estão disponíveis. O Roadmap está no guia, o Playbook descre
 
 > Rode o Fluxo salvo com os exemplos do projeto e mostre a sequência proposta. Explique por que cada passo entrou. Pare na prévia e espere minha escolha antes de exportar.
 
+## O que vem no kit
+
+Este kit serve para reaproveitar passos que a sua IA já executou em sessões anteriores: você vê a sequência, revisa e decide se guarda como instruções. Para isso, você recebe:
+
+**O que o programa faz**
+
+- **[Leitor de registros](fluxo_salvo.py)**: lê os registros de sessões do Claude Code e do Codex e liga cada ação reconhecida ao resultado anotado.
+- **[Filtro de falhas e reversões](fluxo_salvo.py)**: descarta ações que falharam e edições de turnos anteriores a uma reversão, se ela aparece nos registros.
+- **[Prévia dos passos repetidos](fluxo_salvo.py)**: mostra sequências de 2 a 6 passos vistas em pelo menos duas sessões e diz em quantas cada uma apareceu.
+- **[Resumo só com números](fluxo_salvo.py)**: conta sessões, passos e propostas sem mostrar quais são os passos nem o texto das suas conversas.
+- **[Exportação com a sua aprovação](fluxo_salvo.py)**: grava a sequência que você aprovou como skill (instruções para a IA) e preserva o arquivo que já existe.
+
+**O que vem junto**
+
+- **[Três sessões de exemplo](exemplos/)**: trazem registros inventados, dois do Claude Code e um do Codex, para você testar antes de usar os seus.
+- **[Playbook de construção](PLAYBOOK.md)**: explica como montar o leitor em quatro etapas, com pedidos prontos para a IA e uma conferência em cada uma.
+- **[Sete testes automáticos](testes/test_fluxo.py)**: conferem a leitura, a contagem de sessões, as reversões e a trava que exige aprovação antes de salvar.
+
 ---
 
 ## Instalação técnica

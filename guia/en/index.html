@@ -299,7 +299,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#jeitos">The workflow</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">The workflow</a><a href="#importantes">Questions</a><a href="#kit">What’s in the kit</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -329,7 +329,7 @@
 <main>
 
 <section id="resumo"><div class="wrap"><div class="col">
-<p class="kicker">In one sentence</p>
+<p class="kicker">What this kit is for</p>
 <p class="frase"><strong>When you ask the AI to do the same task again, you can reuse steps that already worked.</strong> The free kit does three things:</p>
 <ul class="tres-j">
 <li>It reads your session logs on your computer.</li>
@@ -505,6 +505,32 @@
 <li><div><strong>Recognizing every action.</strong><span>The first version covers a limited set of software development actions.</span></div></li>
 <li><div><strong>Guessing which steps you undid by hand.</strong><span>Review the suggested steps if the logs don’t show what you undid.</span></div></li>
 <li><div><strong>Verifying the whole task.</strong><span>Check that the steps together give you the result you want.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you reuse steps your AI already took in previous sessions. You can preview the sequence, review it, and decide whether to save it as reusable instructions. You get everything in the list below. It's free and runs on your computer with Python 3.10 or later. You or your AI can use each part whenever you need it.</p>
+<div class="duas">
+<div class="bloco">
+<h3>What the program does</h3>
+<ul class="lista sim">
+<li><div><strong>Session log reader</strong><span>reads Claude Code and Codex session logs and matches each action it recognizes to its recorded result.</span></div></li>
+<li><div><strong>Failure and rollback filter</strong><span>filters out failed actions and edits from turns before a rollback when the rollback appears in the logs.</span></div></li>
+<li><div><strong>Preview of repeated steps</strong><span>shows sequences of 2 to 6 steps that appeared in at least two sessions and tells you how many sessions each sequence appeared in.</span></div></li>
+<li><div><strong>Numbers-only summary</strong><span>counts sessions, steps, and suggestions without showing the steps themselves or the text of your conversations.</span></div></li>
+<li><div><strong>Export with your approval</strong><span>saves the sequence you approved as a skill, a set of instructions for the AI, and preserves any existing file.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>Three sample sessions</strong><span>give you two fictional Claude Code session logs and one fictional Codex session log to try before using your own.</span></div></li>
+<li><div><strong>Build playbook</strong><span>shows you how to build the session log reader in four stages, with ready-to-use AI prompts and a check at each stage.</span></div></li>
+<li><div><strong>Seven automated tests</strong><span>check log reading, session counts, rollback handling, and whether the kit requires approval before saving.</span></div></li>
 </ul>
 </div>
 </div>

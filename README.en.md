@@ -17,6 +17,24 @@ All three views are available. The Roadmap is in the guide, the Playbook explain
 
 > Run Fluxo salvo with the project examples and show me the proposed sequence. Explain why each step was included. Stop at the preview and wait for my decision before exporting.
 
+## What’s in the kit
+
+This kit helps you reuse steps your AI already took in previous sessions. You can preview the sequence, review it, and decide whether to save it as reusable instructions. Here’s what you get:
+
+**What the program does**
+
+- **[Session log reader](fluxo_salvo.py)**: reads Claude Code and Codex session logs and matches each action it recognizes to its recorded result.
+- **[Failure and rollback filter](fluxo_salvo.py)**: filters out failed actions and edits from turns before a rollback when the rollback appears in the logs.
+- **[Preview of repeated steps](fluxo_salvo.py)**: shows sequences of 2 to 6 steps that appeared in at least two sessions and tells you how many sessions each sequence appeared in.
+- **[Numbers-only summary](fluxo_salvo.py)**: counts sessions, steps, and suggestions without showing the steps themselves or the text of your conversations.
+- **[Export with your approval](fluxo_salvo.py)**: saves the sequence you approved as a skill, a set of instructions for the AI, and preserves any existing file.
+
+**What's included**
+
+- **[Three sample sessions](exemplos/)**: give you two fictional Claude Code session logs and one fictional Codex session log to try before using your own.
+- **[Build playbook](PLAYBOOK.en.md)**: shows you how to build the session log reader in four stages, with ready-to-use AI prompts and a check at each stage.
+- **[Seven automated tests](testes/test_fluxo.py)**: check log reading, session counts, rollback handling, and whether the kit requires approval before saving.
+
 ---
 
 ## Technical setup
