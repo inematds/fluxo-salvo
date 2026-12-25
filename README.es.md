@@ -17,6 +17,13 @@ Las tres perspectivas están disponibles. La guía incluye la hoja de ruta, el P
 
 > Ejecuta Flujo guardado con los ejemplos del proyecto y muestra la secuencia propuesta. Explica por qué se incluyó cada paso. Detente en la vista previa y espera a que yo decida antes de exportar.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el programa corre en tu computadora sin cobro por uso. Si pegas la instrucción en Claude Code o en Codex, la conversación gasta el límite del plan que ya tienes. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Abre el kit, corre los ejemplos y explica la secuencia cuando pegas la instrucción. Después, sigue la skill que guardaste. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Lee los registros, compara las sesiones, muestra la vista previa y guarda la skill aprobada. Corre con Python en tu computadora, sin llamar a la IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a aprovechar los pasos que tu IA ya ejecutó en sesiones anteriores. Puedes ver la secuencia, revisarla y decidir si la guardas como instrucciones reutilizables. Para eso, recibes lo siguiente:

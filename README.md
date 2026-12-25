@@ -17,6 +17,13 @@ As três visões estão disponíveis. O Roadmap está no guia, o Playbook descre
 
 > Rode o Fluxo salvo com os exemplos do projeto e mostre a sequência proposta. Explique por que cada passo entrou. Pare na prévia e espere minha escolha antes de exportar.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o programa roda no seu computador sem cobrança por uso. Se você colar o pedido no Claude Code ou no Codex, a conversa gasta o limite do plano que você já tem. Confira o preço no site oficial.
+
+- **🧠 IA:** Abre o kit, roda os exemplos e explica a sequência quando você cola o pedido. Depois, segue a skill que você salvou. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Lê os registros, compara as sessões, mostra a prévia e grava a skill aprovada. Roda com Python no seu computador, sem chamar IA.
+
 ## O que vem no kit
 
 Este kit serve para reaproveitar passos que a sua IA já executou em sessões anteriores: você vê a sequência, revisa e decide se guarda como instruções. Para isso, você recebe:

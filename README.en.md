@@ -17,6 +17,13 @@ All three views are available. The Roadmap is in the guide, the Playbook explain
 
 > Run Fluxo salvo with the project examples and show me the proposed sequence. Explain why each step was included. Stop at the preview and wait for my decision before exporting.
 
+## How much it costs
+
+The guide and the kit are free, and the program runs on your computer with no usage fees. If you paste the prompt into Claude Code or Codex, the conversation counts against the limit of the plan you already have. Check the pricing on the official website.
+
+- **🧠 AI:** Opens the kit, runs the examples, and explains the steps when you paste the prompt. After that, it follows the skill you saved. This counts against your plan's limit.
+- **⚙️ Software, no AI:** Reads the logs, compares the sessions, shows the preview, and saves the approved skill. It runs with Python on your computer, without calling AI.
+
 ## What’s in the kit
 
 This kit helps you reuse steps your AI already took in previous sessions. You can preview the sequence, review it, and decide whether to save it as reusable instructions. Here’s what you get:
